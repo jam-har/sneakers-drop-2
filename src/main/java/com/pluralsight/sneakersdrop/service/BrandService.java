@@ -2,10 +2,12 @@ package com.pluralsight.sneakersdrop.service;
 
 import com.pluralsight.sneakersdrop.models.Brand;
 import com.pluralsight.sneakersdrop.models.Headquarters;
+import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
 
+@Service
 public class BrandService {
     private final List<Brand> brands = new ArrayList<>();
 
