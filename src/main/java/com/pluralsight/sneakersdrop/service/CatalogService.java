@@ -8,8 +8,8 @@ import java.util.List;
 
 @Service
 public class CatalogService {
-    private SneakerService sneakerService;
-    private BrandService brandService;
+    private final SneakerService sneakerService;
+    private final BrandService brandService;
 
     public CatalogService(SneakerService sneakerService, BrandService brandService) {
         this.sneakerService = sneakerService;
